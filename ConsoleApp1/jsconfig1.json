@@ -1,0 +1,21 @@
+{
+  "KargoDurumu": "Hazirlaniyor",
+  "SiparisNo": "TR-2026-998877",
+  "ToplamTutar": 2450.5,
+  "PremiumMu": "EVET RE\u0130S",
+  "MusteriBilgisi": {
+    "MusteriIsmi": "Metehan Reis"
+  },
+  "Sepet": [
+    {
+      "UrunKodu": "MS-02",
+      "Ad": "Lazer Mouse",
+      "Fiyat": 1000.5
+    },
+    {
+      "UrunKodu": "KLV-01",
+      "Ad": "Mekanik Klavye",
+      "Fiyat": 1450
+    }
+  ]
+}
